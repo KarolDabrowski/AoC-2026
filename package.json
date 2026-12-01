@@ -1,0 +1,20 @@
+{
+  "name": "advent-of-code-2026",
+  "version": "1.0.0",
+  "type":"module",
+  "main": "index.js",
+  "scripts": {
+    "solve": "tsx",
+    "test": "vitest"
+  },
+  "keywords": ["advent of code", "aoc", "2026"],
+  "author": "Karol Dabrowski",
+  "license": "ISC",
+  "description": "Solutions for Advent of Code 2026",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
